@@ -35,7 +35,7 @@ st.set_page_config(
 )
 
 # HEADER
-st.title("⚡ ML-Driven Circuit Optimization using Graph Neural Networks")
+st.title(" ML-Driven Circuit Optimization using Graph Neural Networks")
 st.caption("Python · PyTorch Geometric · NumPy · Pandas · Streamlit | Nov 2025")
 st.divider()
 
