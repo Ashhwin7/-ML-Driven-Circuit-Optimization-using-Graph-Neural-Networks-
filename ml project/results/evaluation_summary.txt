@@ -1,0 +1,17 @@
+ML-Driven Circuit Optimization — Evaluation Summary
+
+
+Model   : GraphAttentionNet (GAT)
+MSE     : 0.000776
+RMSE    : 0.027856
+MAE     : 0.024489
+R²      : -0.5813
+Pearson : 0.0842  (p=7.654e-01)
+
+Model   : Linear Baseline
+MSE     : 0.000424
+RMSE    : 0.020588
+MAE     : 0.016875
+R²      : 0.1362
+Pearson : 0.3691  (p=1.758e-01)
+
